@@ -62,7 +62,7 @@ class LinkedList{
 //     }
 
 void deleteKthNodeFromEnd(int k){
-     if (head==NULL || head->next==NULL) return;
+     if (head==NULL || head->next==NULL) return3;
 Node* slow=head;Node* fast=head;
 for(int i=0;i<k;i++){
     
